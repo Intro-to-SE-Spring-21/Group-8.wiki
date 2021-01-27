@@ -14,12 +14,12 @@ As a user I want to be able to Write information in a text box and post it for a
 
 **Core Feature** 
 
-**Task Breakdown:**
+### Task Breakdown:
 * Create Database to store post information
 * Create Form to have information inputted
 * Create a submit button when information is ready to post
 
-**Acceptance Criteria:**
+### Acceptance Criteria:
 * A User who has completed a post return them to Live Scroll
 * A User who hits the cancel button return them to Live Scroll
 ## "Retweet" 
