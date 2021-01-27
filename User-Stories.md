@@ -10,7 +10,10 @@ As a user I want to be able to like another user’s tweet.
 
 
 # User Story 3: Follow
-
+As a user I want to be able to follow another user’s account. 
+## Following another user 
+## Unfollowing a user 
+## block user 
 
 # User Story 4: Search Bar
 
