@@ -30,8 +30,14 @@ As a user I want to be able to repost another user’s post.
 **Risk:** Medium 
 
 ### Task Breakdown: 
+* Create "retweet" button to make pointer to past post
+* Create Database to store past information
+* Create Form to Add extra information to "retweet"
+* Create submit button when information is ready to post
 
 ### Acceptance Criteria: 
+* A User who has completed a post return them to Live Scroll
+* A User who hits the cancel button return them to Live Scroll
 
 ## Deleting a tweet 
 As a user I want to be able to delete my own post. 
