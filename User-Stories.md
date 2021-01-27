@@ -16,7 +16,9 @@ As a user I want to be able to follow another user’s account.
 ## block user 
 
 # User Story 4: Search Bar
-
+As a user I want to be able to search [website name] based upon the search query I type.  
+## Searching Users  
+## Searching Hashtags 
 
 # User Story 5: Account Page
 ## 
