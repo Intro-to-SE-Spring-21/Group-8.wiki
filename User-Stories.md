@@ -47,8 +47,13 @@ As a user I want to be able to delete my own post.
 **Risk:** High 
 
 ### Task Breakdown: 
+* Create delete button on personal post
+* Create form for confirmation
+* Delete tweet from database
 
 ### Acceptance Criteria: 
+* A User who has completed deleting tweet return them to Account Page
+* A User who hits cancel button return them to Account Page
 
 # User Story 2: "Like" 
 As a user I want to be able to like another user’s tweet. 
