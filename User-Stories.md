@@ -29,12 +29,20 @@ As a user I want to be able to repost another user’s post.
 
 **Risk:** Medium 
 
+### Task Breakdown: 
+
+### Acceptance Criteria: 
+
 ## Deleting a tweet 
 As a user I want to be able to delete my own post. 
 
 **Priority:** Low 
 
 **Risk:** High 
+
+### Task Breakdown: 
+
+### Acceptance Criteria: 
 
 # User Story 2: "Like" 
 As a user I want to be able to like another user’s tweet. 
@@ -51,11 +59,19 @@ As a user I want to be able to like another user’s tweet.
 
 **Core Feature** 
 
+### Task Breakdown: 
+
+### Acceptance Criteria: 
+
 ## Removing a Like 
 
 **Priority:** 
 
 **Risk:** 
+
+### Task Breakdown: 
+
+### Acceptance Criteria: 
 
 # User Story 3: Follow 
 As a user I want to be able to follow another user’s account. 
@@ -72,17 +88,29 @@ As a user I want to be able to follow another user’s account.
 
 **Core Feature** 
 
+### Task Breakdown: 
+
+### Acceptance Criteria: 
+
 ## Unfollowing a user 
 
 **Priority:** 
 
 **Risk:**  
 
+### Task Breakdown: 
+
+### Acceptance Criteria: 
+
 ## block user 
 
 **Priority:** 
 
 **Risk:** 
+
+### Task Breakdown: 
+
+### Acceptance Criteria: 
 
 # User Story 4: Search Bar 
 As a user I want to be able to search [website name] based upon the search query I type.  
@@ -97,11 +125,19 @@ As a user I want to be able to search [website name] based upon the search query
 
 **Risk:**  
 
+### Task Breakdown: 
+
+### Acceptance Criteria: 
+
 ## Searching Hashtags 
 
 **Priority:** 
 
 **Risk:**   
+
+### Task Breakdown: 
+
+### Acceptance Criteria: 
 
 # User Story 5: Account Page 
 As I user I want to be able view, edit, and modify my account page.  
@@ -116,11 +152,19 @@ As I user I want to be able view, edit, and modify my account page.
 
 **Risk:**  
 
+### Task Breakdown: 
+
+### Acceptance Criteria: 
+
 ## Username and password 
 
 **Priority:** 
 
 **Risk:**  
+
+### Task Breakdown: 
+
+### Acceptance Criteria: 
 
 ## Bio (Name, Age, Description, Email) 
 
@@ -128,8 +172,16 @@ As I user I want to be able view, edit, and modify my account page.
 
 **Risk:**  
 
+### Task Breakdown: 
+
+### Acceptance Criteria: 
+
 ## Live Scroll 
 
 **Priority:** 
 
 **Risk:** 
+
+### Task Breakdown: 
+
+### Acceptance Criteria: 
