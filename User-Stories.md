@@ -5,3 +5,6 @@
 
 
 # User Story 3: Follow
+
+
+# User Story 4: Search Bar
