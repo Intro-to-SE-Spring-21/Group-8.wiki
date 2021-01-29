@@ -64,25 +64,30 @@ As a user I want to be able to like another user’s tweet.
 
 ## Liking another tweet 
 
-**Priority:** 
+**Priority:** High
 
-**Risk:** 
+**Risk:** Low
 
 **Core Feature** 
 
 ### Task Breakdown: 
+* Create a "Like" button
+* Create a database that keeps track of who has liked which post
 
 ### Acceptance Criteria: 
+* A User who hits the like button will have the button light up.
 
 ## Removing a Like 
 
-**Priority:** 
+**Priority:** Low
 
-**Risk:** 
+**Risk:** Low
 
 ### Task Breakdown: 
+* Change the "Like" button to a toggle switch
 
 ### Acceptance Criteria: 
+* A User who unlikes a post the button will change back to black and white
 
 # User Story 3: Follow 
 As a user I want to be able to follow another user’s account. 
@@ -93,9 +98,9 @@ As a user I want to be able to follow another user’s account.
 
 ## Following another user 
 
-**Priority:** 
+**Priority:** High
 
-**Risk:** 
+**Risk:** Medium
 
 **Core Feature** 
 
@@ -105,9 +110,9 @@ As a user I want to be able to follow another user’s account.
 
 ## Unfollowing a user 
 
-**Priority:** 
+**Priority:** Medium
 
-**Risk:**  
+**Risk:**  Medium
 
 ### Task Breakdown: 
 
@@ -115,9 +120,9 @@ As a user I want to be able to follow another user’s account.
 
 ## block user 
 
-**Priority:** 
+**Priority:** Low
 
-**Risk:** 
+**Risk:** Medium
 
 ### Task Breakdown: 
 
@@ -132,9 +137,9 @@ As a user I want to be able to search [website name] based upon the search query
 
 ## Searching Users  
 
-**Priority:** 
+**Priority:** Medium
 
-**Risk:**  
+**Risk:** Low
 
 ### Task Breakdown: 
 
@@ -142,9 +147,9 @@ As a user I want to be able to search [website name] based upon the search query
 
 ## Searching Hashtags 
 
-**Priority:** 
+**Priority:** Low
 
-**Risk:**   
+**Risk:** Low
 
 ### Task Breakdown: 
 
@@ -159,9 +164,9 @@ As I user I want to be able view, edit, and modify my account page.
 
 ## Login Screen 
 
-**Priority:** 
+**Priority:** High
 
-**Risk:**  
+**Risk:** High
 
 ### Task Breakdown: 
 
@@ -169,9 +174,9 @@ As I user I want to be able view, edit, and modify my account page.
 
 ## Username and password 
 
-**Priority:** 
+**Priority:** High
 
-**Risk:**  
+**Risk:** High
 
 ### Task Breakdown: 
 
@@ -179,9 +184,9 @@ As I user I want to be able view, edit, and modify my account page.
 
 ## Bio (Name, Age, Description, Email) 
 
-**Priority:** 
+**Priority:** Low
 
-**Risk:**  
+**Risk:** Medium 
 
 ### Task Breakdown: 
 
@@ -189,9 +194,9 @@ As I user I want to be able view, edit, and modify my account page.
 
 ## Live Scroll 
 
-**Priority:** 
+**Priority:** High
 
-**Risk:** 
+**Risk:** High
 
 ### Task Breakdown: 
 
