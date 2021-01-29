@@ -81,7 +81,7 @@ As a user I want the tweet to be removed from my account.
 
 
 
-# User Story 2: "Like" 
+# Core Feature 2: "Like" 
 As a user I want to be able to like another user’s tweet. 
 
 **Priority:** High 
@@ -115,7 +115,7 @@ As a user I want to be able to like another user’s tweet.
 ### Acceptance Criteria: 
 * A User who unlikes a post the button will change back to black and white
 
-# User Story 3: Follow 
+# Core Feature 3: Follow 
 As a user I want to be able to follow another user’s account. 
 
 **Priority:** High 
