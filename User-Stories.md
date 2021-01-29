@@ -1,5 +1,5 @@
 # Core Feature 1: Tweeting 
-## User Story 1: Self tweet 
+## User Story 1: Create tweet 
 **Priority:** High 
 
 **Risk:** High 
