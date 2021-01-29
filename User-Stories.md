@@ -1,8 +1,11 @@
 # Core Feature 1: Tweeting 
 ## User Story 1: Self tweet 
 **Priority:** High 
+
 **Risk:** High 
-**Story Points ** 5
+
+**Story Points** 5
+
 ### Sub Stories
 * As a user I want to be able to select the create tweet button. 
 * As a user I want to be able to write into a text forum and post it for all other users to see.  
