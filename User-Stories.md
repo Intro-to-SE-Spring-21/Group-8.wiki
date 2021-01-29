@@ -154,7 +154,7 @@ As a user I want to be able to follow another user’s account.
 
 ### Acceptance Criteria: 
 
-# User Story 4: Search Bar 
+# Core Feature 4: Search Bar 
 As a user I want to be able to search [website name] based upon the search query I type.  
 
 **Priority:** Medium 
@@ -181,7 +181,7 @@ As a user I want to be able to search [website name] based upon the search query
 
 ### Acceptance Criteria: 
 
-# User Story 5: Account Page 
+# Core Feature 5: Account Page 
 As I user I want to be able view, edit, and modify my account page.  
 
 **Priority:** High 
