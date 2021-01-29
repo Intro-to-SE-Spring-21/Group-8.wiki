@@ -6,7 +6,7 @@ As a user I want to be able to send a Tweet out.
 **Risk:** High 
 
 ## Self tweet 
-As a user I want to be able to Write information in a text box and post it for all other users to see. 
+As a user I want to be able to write information in a text box and post it for all other users to see. 
 
 **Priority:** High 
 
