@@ -10,7 +10,7 @@
 
 As a user I want to be able to select the create tweet button. 
 
-As a user I want to be able to write into a text forum and post it for all other users to see.  
+As a user I want to be able to write into the text box.
 
 As a user I want to be hit the ‘Submit tweet’ button and be redirected to my profile feed where my new tweet will be presented. 
 
