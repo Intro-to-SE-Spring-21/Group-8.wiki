@@ -82,19 +82,18 @@ As a user I want the tweet to be removed from my account.
 
 
 # Core Feature 2: "Like" 
-As a user I want to be able to like another user’s tweet. 
 
-**Priority:** High 
 
-**Risk:** Low 
-
-## Liking another tweet 
+## User Story 4: Liking another tweet 
 
 **Priority:** High
 
 **Risk:** Low
+**Story Points:** 5
 
-**Core Feature** 
+### Sub Stories:
+
+put steps here
 
 ### Task Breakdown: 
 * Create a "Like" button
@@ -103,11 +102,16 @@ As a user I want to be able to like another user’s tweet.
 ### Acceptance Criteria: 
 * A User who hits the like button will have the button light up.
 
-## Removing a Like 
+## User Story 5: Removing a Like 
 
 **Priority:** Low
 
 **Risk:** Low
+**Story Points:** 6
+
+###Sub Stories:
+
+put sub stories here
 
 ### Task Breakdown: 
 * Change the "Like" button to a toggle switch
@@ -116,19 +120,15 @@ As a user I want to be able to like another user’s tweet.
 * A User who unlikes a post the button will change back to black and white
 
 # Core Feature 3: Follow 
-As a user I want to be able to follow another user’s account. 
-
-**Priority:** High 
-
-**Risk:** Medium 
 
 ## Following another user 
+As a user I want to be able to follow another user’s account. 
 
 **Priority:** High
 
 **Risk:** Medium
 
-**Core Feature** 
+###Sub Stories
 
 ### Task Breakdown: 
 
