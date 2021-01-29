@@ -4,23 +4,28 @@
 
 **Risk:** High 
 
-**Story Points** 5
+**Story Points:** 5
 
 ### Sub Stories
 
 * As a user I want to be able to select the create tweet button. 
+
 * As a user I want to be able to write into a text forum and post it for all other users to see.  
+
 * As a user I want to be hit the ‘Submit tweet’ button and be redirected to my profile feed where my new tweet will be presented. 
 
 ### Task Breakdown:
 
 * Create Database to store post information
+
 * Create Form to have information inputted
+
 * Create a submit button when information is ready to post
 
 ### Acceptance Criteria:
 
 * A User who has completed a post return them to Live Scroll
+
 * A User who hits the cancel button return them to Live Scroll
 
 ## User Story 2: “Retweet" 
@@ -33,7 +38,9 @@
 ### Sub Stories
 
 As a user I want to be able to view the desired tweet to repost
+
 As a user I want to be able to select the retweet button under another user’s post.
+
 As I user I want to be able to view the new retweeted tweet under my profile.
 
 ### Task Breakdown: 
