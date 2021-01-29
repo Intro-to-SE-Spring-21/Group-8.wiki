@@ -30,7 +30,7 @@
 
 **Story Points** 3
 
-**Sub Stories**
+### Sub Stories
 
 As a user I want to be able to view the desired tweet to repost
 As a user I want to be able to select the retweet button under another user’s post.
@@ -56,7 +56,7 @@ As a user I want to be able to delete my own post.
 
 **Risk:** High 
 
-***Sub Stories***
+### Sub Stories
 
 As a user I want to be able to navigate to my profile and view my previous tweets
 As a user I want to be able to select the ‘delete tweet’ button under the desired tweet.
