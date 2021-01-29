@@ -23,7 +23,6 @@
 * A User who has completed a post return them to Live Scroll
 * A User who hits the cancel button return them to Live Scroll
 
-
 ## User Story 2: “Retweet" 
 **Priority:** Low 
 
