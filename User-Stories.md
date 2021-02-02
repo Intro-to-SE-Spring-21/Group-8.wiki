@@ -294,36 +294,49 @@ As a user I want to be able to follow another user’s account.
 **Priority:** High 
 
   
-
 **Risk:** Medium 
 
-  
+ **Story Points** 6
 
 ### Sub Stories 
 
-  
+ As a user I want to be able to navigate to the desired account I want to follow.
+
+As a user I want to be able to select the account I want to follow and view their profile page.
+
+As a user I want to be able to select the follow button on the account profile page.
+
+As a user I want to be able to see the followed account's tweets and interactions on my feed
 
 ### Task Breakdown:  
 
-  
+ [WIP]
 
 ### Acceptance Criteria:  
 
-  
+  [WIP]
 
 ## User Story 6: Unfollowing a user  
 
-  
+  As a user I want to be able to unfollow a user that I am currently following.
 
 **Priority:** Medium 
 
   
-
 **Risk:**  Medium 
+
+**Story Points** 6
 
  ### Sub Stories 
 
  
+As a user I want to be able to navigate to the desired account I want to unfollow.
+
+As a user I want to be able to select the account I want to unfollow and view their profile page.
+
+As a user I want to be able to select the unfollow button on the account profile page.
+
+As a user I want to no longer see the followed accounts interactions on my feed.
 
 ### Task Breakdown:  
 
@@ -335,23 +348,33 @@ As a user I want to be able to follow another user’s account.
 
 ## User Story 7: Block user  
 
-  
+As a user I want to block a user and no longer see any content related to them.  
 
 **Priority:** Low 
 
   
-
 **Risk:** Medium 
 
- 9 
+ **Story Points* 6
+
+### Sub Stories
+
+
+ As a user I want to be able to navigate to the desired account I want to block.
+
+As a user I want to be able to select the account I want to block and view their profile page.
+
+As a user I want to be able to select the block button on the desired account profile page.
+
+As a user I want to be unable to see the blocked account's tweets and interactions on my feed
 
 ### Task Breakdown:  
 
-  
+ [WIP]
 
 ### Acceptance Criteria:  
 
-  
+  [WIP]
 
 # Core Feature 4: Search Bar  
 
