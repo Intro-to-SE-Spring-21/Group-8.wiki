@@ -245,7 +245,7 @@ As a user I want to see the number of likes updated under the tweet.
 
   
 
-###Sub Stories: 
+### Sub Stories: 
 
   
 
@@ -299,7 +299,7 @@ As a user I want to be able to follow another user’s account.
 
   
 
-###Sub Stories 
+### Sub Stories 
 
   
 
