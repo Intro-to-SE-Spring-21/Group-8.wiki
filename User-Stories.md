@@ -2,6 +2,8 @@
 
 ## User Story 1: Create tweet  
 
+As a user I want to be able to create a tweet and send it out across the network.
+
 **Priority:** High  
 
   
@@ -33,6 +35,7 @@ As a user I want to be hit the ‘Submit tweet’ button and be redirected to my
 ### Task Breakdown: 
 
   
+[Work in progress]
 
 * Create Database to store post information 
 
@@ -44,7 +47,7 @@ As a user I want to be hit the ‘Submit tweet’ button and be redirected to my
 
 ### Acceptance Criteria: 
 
-  
+[Work in progress]
 
 * A User who has completed a post return them to Live Scroll 
 
@@ -53,6 +56,8 @@ As a user I want to be hit the ‘Submit tweet’ button and be redirected to my
   
 
 ## User Story 2: “Retweet"  
+
+As a user I want to be able to retreat another user's tweet so that it appears on my account feed and my followers can see it.
 
 **Priority:** Low  
 
@@ -84,7 +89,7 @@ As I user I want to be able to view the new retweeted tweet under my profile.
 
 ### Task Breakdown:  
 
-  
+ [Work in progress]
 
 * Create "retweet" button to make pointer to past post 
 
@@ -98,7 +103,7 @@ As I user I want to be able to view the new retweeted tweet under my profile.
 
 ### Acceptance Criteria:  
 
-  
+[Work in progress]  
 
 * A User who has completed a post return them to Live Scroll 
 
@@ -110,7 +115,7 @@ As I user I want to be able to view the new retweeted tweet under my profile.
 
   
 
-As a user I want to be able to delete my own post.  
+As a user I want to be able to delete my own previous tweet.  
 
   
 
@@ -144,6 +149,8 @@ As a user I want the tweet to be removed from my account.
 
 ### Task Breakdown:  
 
+[Work in progress]
+
 * Create delete button on personal post 
 
 * Create form for confirmation 
@@ -153,6 +160,8 @@ As a user I want the tweet to be removed from my account.
   
 
 ### Acceptance Criteria:  
+
+[Work in progress]
 
 * A User who has completed deleting tweet return them to Account Page 
 
@@ -172,7 +181,7 @@ As a user I want the tweet to be removed from my account.
 
 ## User Story 4: Liking another tweet  
 
-  
+ As a user I would like to like another user's tweet.
 
 **Priority:** High 
 
@@ -204,6 +213,8 @@ As a user I want to see the number of likes updated under the tweet.
 
 ### Task Breakdown:  
 
+[Work in progress]
+
 * Create a "Like" button 
 
 * Create a database that keeps track of who has liked which post 
@@ -212,13 +223,15 @@ As a user I want to see the number of likes updated under the tweet.
 
 ### Acceptance Criteria:  
 
+[Work in progress]
+
 * A User who hits the like button will have the button light up. 
 
   
 
 ## User Story 5: Removing a Like  
 
-  
+ As a user I would like to remove a like from a tweet that I previously liked
 
 **Priority:** Low 
 
@@ -254,11 +267,15 @@ As a user I want to see the number of likes updated under the tweet.
 
 ### Task Breakdown:  
 
+[Work in progress]
+
 * Change the "Like" button to a toggle switch 
 
   
 
 ### Acceptance Criteria:  
+
+[Work in progress]
 
 * A User who unlikes a post the button will change back to black and white 
 
