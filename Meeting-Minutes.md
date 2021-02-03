@@ -1,4 +1,20 @@
 
+## [1/29/20]
+
+In this meeting we finalized the draft of our requirements document.
+
+* Updated and enhanced the look of the wiki using Markdown.
+* Finished the draft of the core feature user stories
+* Narrowed down our additional features and began working on user story template for them.
+
+
+## [1/27/20]
+
+In this meeting we began work on user stories.
+
+* We worked to create the initial wiki repo page.
+* Worked more on fleshing out the user story requirements and beg
+
 
 ## [1/22/20]
 
@@ -39,3 +55,8 @@ When discussing programming languages and frameworks we decided we could either 
 
 * Deleting content 
 
+### Goals for next meeting:
+
+* get everyone's local environment setup.
+* Practice proper branching and committing procedures
+* get our user stories done
