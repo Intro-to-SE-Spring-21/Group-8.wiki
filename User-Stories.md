@@ -285,7 +285,7 @@ As a user I want to see the number of likes updated under the tweet.
 
   
 
-## User Story 5: Following another user  
+## User Story 6: Following another user  
 
 As a user I want to be able to follow another user’s account.  
 
@@ -310,12 +310,18 @@ As a user I want to be able to see the followed account's tweets and interaction
 
 ### Task Breakdown:  
 
-   [WIP]
+ * Create Accounts 
+ * Create simple profile page
+ * Create Account directory on homepage
  * Create a "follow" button
+ * Update database table linking the two accounts together.
+ * Show the followed account in the users profile
 
 ### Acceptance Criteria:  
-
-  [WIP]
+ 
+ * The user can successfully navigate to the list of accounts.
+ * The user can successfully select the follow button under another users account
+ * The user can view the accounts they are following under there profile. 
 
 ## User Story 6: Unfollowing a user  
 
