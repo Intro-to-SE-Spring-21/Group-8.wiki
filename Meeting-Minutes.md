@@ -1,3 +1,47 @@
+## [2/5/20]
+
+In this meeting we the initial run time environment for our server setup. 
+
+
+In this we reviewed git.
+
+## [2/12/20]
+
+In this meeting we discussed our approach to building the website using the Django framework.
+
+* Discussed what tutorials and documentation we need to review to get started
+* Created more detailed task breakdown for our issues for sprint 2. 
+* Began to divvy out different tasks amoung team members.
+
+## [2/19/20]
+
+Worked on the initial homepage implementation for the website.
+
+* Discussed and implemented the login, logout, and register features of the website
+* Reviewed the flow of how our website interacts with the Django backend.
+
+## [2/23/20]
+
+Continued work setting up the homepage and the profile page for our website.
+
+* Begin work on updating the look and feel of the website
+* Began work on the "Follow another user" feature.
+
+## [2/24/20]
+
+In this meeting we continued to work on our core feature implementations for create a tweet and follow another user.
+
+* Created additional issues that popped up during working on core features
+* Traded thoughts about the technical details of our implementation.
+
+## [2/26/20]
+
+In this meeting we went over the requirements and reviewed our work for sprint 2.
+
+* Reviewed all our previous commits and issues
+* Created any last minute issues that needed to be completed before sunday
+* Went over grading rubric for sprint 2
+* Looked ahead at sprint 3
 
 ## [1/29/20]
 
