@@ -1,9 +1,16 @@
-## [2/5/20]
+## [2/24/20]
 
-In this meeting we the initial run time environment for our server setup. 
+In this meeting we continued to work on our core feature implementations for create a tweet and follow another user.
 
+* Created additional issues that popped up during working on core features
+* Traded thoughts about the technical details of our implementation.
 
-In this we reviewed git.
+## [2/19/20]
+
+Worked on the initial homepage implementation for the website.
+
+* Discussed and implemented the login, logout, and register features of the website
+* Reviewed the flow of how our website interacts with the Django backend.
 
 ## [2/12/20]
 
@@ -13,26 +20,18 @@ In this meeting we discussed our approach to building the website using the Djan
 * Created more detailed task breakdown for our issues for sprint 2. 
 * Began to divvy out different tasks amoung team members.
 
-## [2/19/20]
+## [2/10/20]
 
-Worked on the initial homepage implementation for the website.
+In this we reviewed how to properly use git for all of our issues.
 
-* Discussed and implemented the login, logout, and register features of the website
-* Reviewed the flow of how our website interacts with the Django backend.
+* Decided on the process of branching off of develop and merging our changes there, and then merging all of our sprint changes from develop into main.
 
-## [2/23/20]
+## [2/5/20]
 
-Continued work setting up the homepage and the profile page for our website.
+In this meeting we the initial run time environment for our website setup.
 
-* Begin work on updating the look and feel of the website
-* Began work on the "Follow another user" feature.
-
-## [2/24/20]
-
-In this meeting we continued to work on our core feature implementations for create a tweet and follow another user.
-
-* Created additional issues that popped up during working on core features
-* Traded thoughts about the technical details of our implementation.
+* We got Django installed on all of our systems 
+* Pushed the initial website repository up into git
 
 ## [2/26/20]
 
