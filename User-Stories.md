@@ -237,18 +237,29 @@ As a user I want to be unable to see the blocked account's tweets and interactio
 
 ## User Story 8: Search Tweet 
 
-As a user I want to be able to search for tweets on [website name] based upon the search query I type.   
+As a user I want to be able to search for tweets on Twitter based upon a given search query. 
 
 **Priority:** Medium  
 
-**Risk:** Low  
+**Risk:** Medium
+
+**Story Points** 4  
 
 ### Sub Stories 
 
+As a user I would like to be able to type a search query above the feed of tweets.
+As a user I would like to hit the submit button and have the feed of tweets filtered down to the criteria given in the search query.
+
 ### Task Breakdown:  
+
+* Build a search query form
+* Create a get request that handles the user input and returns a filtered list of tweets
+* Display the filtered list of tweets to the webpage
 
 ### Acceptance Criteria: 
 
+* The user can successfully enter a search query into the search form.
+* The form correctly filters based off of the given user input
 
 ## User Story 9: Searching Users   
 
@@ -263,7 +274,6 @@ As a user I want to be able to search for tweets on [website name] based upon th
 ### Task Breakdown:  
 
 ### Acceptance Criteria:  
-
 
 ## User Story 9: Searching Hashtags  
 
@@ -280,7 +290,7 @@ As a user I want to be able to search for posts with a specific hashtag on [webs
 ### Acceptance Criteria:  
 
 
-# Extra Feature 5: Account Page  
+# Extra Feature 5: Profile Page  
 
 As I user I want to be able view, edit, and modify my account page.   
 
@@ -290,18 +300,35 @@ As I user I want to be able view, edit, and modify my account page.
 
 ## User Story 10: Login Screen  
 
+As a user I would like to be able to click a login button and be taken to the login page to login as a user
+
 **Priority:** High 
 
-**Risk:** High 
+**Risk:** High
+
+**Story Points** 7
 
 ### Sub Stories 
 
-### Task Breakdown:  
+As a user I would like to be able to find and select the login button which redirects me to the login page
+As a user I would like to securely pass my username and password into the login form, and have that verified with my account information
+As a user if I pass the correct credentials I would like to be logged in and be able to interact as an authenticated user with the website.
+
+### Task Breakdown: 
+
+* Integrate the django login form into our database
+* Add CSS to make the login page look similar to the rest of our website
+* Verify if correct account information was given, and log the user into the website if so.
+* Redirect the user to the previous page once logged in
 
 ### Acceptance Criteria:  
 
+* The login form can successfully parse valid and invalid account information.
+* Correct login information is verified with the database, and then the user is logged into the site.
+* A user can not login with incorrect information.
+* A user can log out at anytime using the logout button. 
 
-## User Story 11: View Account Page 
+## User Story 11: View Profile Page 
 
 **Priority:** High 
 
