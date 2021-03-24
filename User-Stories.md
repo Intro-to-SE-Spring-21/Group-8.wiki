@@ -330,13 +330,31 @@ As a user if I pass the correct credentials I would like to be logged in and be 
 
 ## User Story 11: View Profile Page 
 
+As a user I would like to view my own profile page or another user's profile page.
+
 **Priority:** High 
 
 **Risk:** High 
 
-### Task Breakdown:  
+**Story Points** 4
+
+### Sub Stories
+
+As a user I would like to be able to select any username and be taken to their account page
+As a user I would like to be able to view the users public account information (name, username, bio, profile picture)
+As a user I would like to be able to view an accounts activity (tweets, likes, retweets, followers, and following)
+
+### Task Breakdown:
+
+* Build a unique URL for every profile page
+* Build a profile page that can display all of the required account information and account activity
+* Create a tab system within the profile page that allows the user to select between different types of account activity  
 
 ### Acceptance Criteria:  
+
+* Clicking on a username will redirect the user to that profile page.
+* The profile page displays all of the correct account information for a given user
+* The user can select between the different account activity tabs, and only that specific user's account activity is shown.
 
 
 ## Bio (Name, Age, Description, Email)  
