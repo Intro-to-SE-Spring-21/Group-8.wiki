@@ -1,13 +1,13 @@
-## [1/12/20]
+## [3/12/20]
 
 In this meeting we reviewed our work for the sprint 3. We discussed if we needed to make any last minute changes, and reviewed the current bugs that we had. We also went over the new issues we needed to work on for sprint 4.
 
-## [1/5/20]
+## [3/5/20]
 
 In this meeting we discussed several bugs we were getting when trying to implement the paging system on a users profile page. We figured out a solution and then discussed any changes we needed to make to the current issues.
 
 
-## [1/3/20]
+## [3/3/20]
 
 In this meeting we reviewed what we needed to get done for Sprint 3. We assigned an appropriate amount of issues to each team member. We discussed what we needed to do to implement the third core feature.
 
