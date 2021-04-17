@@ -292,19 +292,6 @@ As a user I would like to be able to view an accounts activity (tweets, likes, r
 * The profile page displays all of the correct account information for a given user
 * The user can select between the different account activity tabs, and only that specific user's account activity is shown.
 
-# Additional Feature: Bio
-
-## User story: Bio (Name, Age, Description, Email)  
-
-**Priority:** Low 
-
-**Risk:** Medium  
-
-### Task Breakdown:  
-
-### Acceptance Criteria:  
-
-
 # Additional Feature: Account Settings page
 
 ## User Story 12: View and Edit Account Settings 
@@ -313,6 +300,15 @@ As a user I would like to be able to view an accounts activity (tweets, likes, r
 
 **Risk:** High 
 
+**Story Points** 4
+
 ### Task Breakdown:  
 
+* Create a settings page that can be updated by the given user
+* Add form to update account settings
+* update the view to process the submit button
+
+
 ### Acceptance Criteria: 
+
+* The user can successfully update their profile page
